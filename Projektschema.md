@@ -1,0 +1,1 @@
+Hier soll die Struktur der Software dargestellt werden.
