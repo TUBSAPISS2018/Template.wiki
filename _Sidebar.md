@@ -6,6 +6,6 @@
 
 [[Sprint 1]]
 
-* [Planung](Planung_Sprint_1)
+* [[Planung|Sprint 1 : Planung]]
 * [[Sprint 1: Protokolle der Sprintmeetings]]
-* [[Sprint 1: Abschlussprotokoll|Abschluss Sprint 1]]
+* [[Abschlussprotokoll|Abschluss Sprint 1]]
