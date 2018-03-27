@@ -1,1 +1,0 @@
-Abschluss des ersten Sprints
