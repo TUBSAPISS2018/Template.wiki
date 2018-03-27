@@ -1,1 +1,0 @@
-Im ersten Sprint sollen folgende Punkte bearbeitet werden:
