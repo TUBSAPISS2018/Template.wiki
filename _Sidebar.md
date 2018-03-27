@@ -18,3 +18,6 @@
     1. [[Planung|Sprint 4: Planung]]
     2. [[Protokolle der Sprintmeetings|Sprint 4: Protokolle der Sprintmeetings]]
     3. [[Abschlussprotokoll|Sprint 4: Abschluss]]
+6. [[Bug Reports]]
+7. [[Commits]]
+8. [[Anleitung]]
