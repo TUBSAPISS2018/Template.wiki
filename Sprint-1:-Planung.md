@@ -1,0 +1,1 @@
+Die folgenden Aufgaben sollen im ersten Sprint bearbeitet werden:
