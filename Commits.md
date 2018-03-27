@@ -1,9 +1,3 @@
-### Version:
-
-### Commit:
-
-***
-
 ## Zu bewertende Commits:
 
 ### Mitglied 1:
