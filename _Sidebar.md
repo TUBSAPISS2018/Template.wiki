@@ -10,4 +10,4 @@
 * [[Sprint 1: Protokolle der Sprintmeetings]]
 * [[Sprint 1: Abschlussprotokoll]]
 
-[Planung](/Sprint 1: Planung)
+[User-Stories](User-Stories)
