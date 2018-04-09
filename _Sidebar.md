@@ -21,4 +21,5 @@
     3. [[Abschlussprotokoll|Sprint 4: Abschluss]]
 8. [[Bug Reports]]
 9. [[Commits]]
-10. [[Anleitung]]
+10. [[Dokumentierte Funktionen]]
+11. [[Anleitung]]
