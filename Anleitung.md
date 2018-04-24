@@ -1,5 +1,5 @@
-[Link zur Anleitung](/url/der/Anleitung)
+Link zur Anleitung einfügen (Die Anleitung muss sich entweder im Projekt-Wiki oder im Projekt-Code-Repo befinden).
 
 alternativ:
 
-Hier die Anleitung einfügen
+Hier die Anleitung erstellen. 
