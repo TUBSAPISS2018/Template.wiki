@@ -1,6 +1,6 @@
 ## User Story 1 (Name des Gruppenmitglieds)
 
-Als <Rolle> möchte ich <eine Aktion> ausführen, weil sie <diesen Nutzen> bringt.
+Als `<Rolle>` möchte ich `<eine Aktion>` ausführen, weil sie `<diesen Nutzen>` bringt.
 
 ### Zielkriterien
 
@@ -11,7 +11,7 @@ Als <Rolle> möchte ich <eine Aktion> ausführen, weil sie <diesen Nutzen> bring
 
 ## User Story 2 (Name des Gruppenmitglieds)
 
-Als <Rolle> möchte ich <eine Aktion> ausführen, weil sie <diesen Nutzen> bringt.
+Als `<Rolle>` möchte ich `<eine Aktion>` ausführen, weil sie `<diesen Nutzen>` bringt.
 
 ### Zielkriterien
 
@@ -22,7 +22,7 @@ Als <Rolle> möchte ich <eine Aktion> ausführen, weil sie <diesen Nutzen> bring
 
 ## User Story 3 (Name des Gruppenmitglieds)
 
-Als <Rolle> möchte ich <eine Aktion> ausführen, weil sie <diesen Nutzen> bringt.
+Als `<Rolle>` möchte ich `<eine Aktion>` ausführen, weil sie `<diesen Nutzen>` bringt.
 
 ### Zielkriterien
 
@@ -33,7 +33,7 @@ Als <Rolle> möchte ich <eine Aktion> ausführen, weil sie <diesen Nutzen> bring
 
 ## User Story 4 (Name des Gruppenmitglieds)
 
-Als <Rolle> möchte ich <eine Aktion> ausführen, weil sie <diesen Nutzen> bringt.
+Als `<Rolle>` möchte ich `<eine Aktion>` ausführen, weil sie `<diesen Nutzen>` bringt.
 
 ### Zielkriterien
 
