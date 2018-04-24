@@ -1,5 +1,8 @@
+Für jedes Gruppenmitglied:
+
 ## Erstellt von:
 
-## Link:
-
-[Link zum Issue](https://github.com/TUBSAPISS2018/Template/issues/1)
+### [Link zum Issue](https://github.com/TUBSAPISS2018/Template/issues/1)
+oder:
+### Beschreibung hier entsprechend der verlinkten [Issue-Vorlage](https://github.com/TUBSAPISS2018/Template/issues/1)
+***
