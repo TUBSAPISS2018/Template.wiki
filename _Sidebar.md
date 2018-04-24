@@ -1,4 +1,4 @@
-![Sidebar_header](/img/sidebarheader.png)
+[[/img/sidebarheader.png|Sidebar_header]]
 
 1. [[Home]]
 2. [[User-Stories]]
