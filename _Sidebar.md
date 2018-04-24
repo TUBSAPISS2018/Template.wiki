@@ -1,4 +1,4 @@
-## Projektmappe
+![Sidebar_header](/img/sidebarheader.png)
 
 1. [[Home]]
 2. [[User-Stories]]
